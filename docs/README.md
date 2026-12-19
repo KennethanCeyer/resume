@@ -1,136 +1,72 @@
-<h1 align="center">SungMin Han</h1>
-<blockquote align="center">Kenneth Han | MLOps Lead | GDE for ML | GDG Golang Korea Organizer</blockquote>
-<p align="center"><a href="mailto://kenneth@pigno.se">kenneth@pigno.se</a></p>
+<h1 align="center">Sungmin Han</h1>
 
-## CAREER
+<p align="center">Customer Success Technical Architect | AI Engineer</p>
+<p align="center">AI/ML & Cloud GDE (Google Developer Experts)<br />Google Cloud AI/ML and Modern Architecture Champion</p>
 
-- **2021.1 - (Currently working)** | Riiid (https://www.riiid.co/en/main) / MLOps Lead
-- **2018.7 - 2020.10** | Naver Clova (https://www.navercorp.com) / Research Engineer
-- **2015.11 - 2018.5** | IGAWorks (https://www.igaworks.com) / Software Engineer
-- **2015.2 - 2015.8**  | Jisiklog, Simsimi / Software Engineer
+<p align="center">
+  <a href="https://www.sungmin.me/en/resume"><img src="https://img.shields.io/badge/web-sungmin.me-555555?style=flat&labelColor=222222" alt="Web Resume" /></a>
+  <a href="../resume_sungmin_han.pdf"><img src="https://img.shields.io/badge/format-PDF-555555?style=flat&labelColor=222222" alt="PDF Resume" /></a>
+  <a href="../resume.en.json"><img src="https://img.shields.io/badge/format-JSON%20Resume-555555?style=flat&labelColor=222222" alt="JSON Resume" /></a>
+  <a href="../README.ko.md"><img src="https://img.shields.io/badge/language-Korean-555555?style=flat&labelColor=222222" alt="Korean Resume" /></a>
+</p>
 
-## WORK EXPERIENCE
+## Contact
 
-### Data Engineering at Riiid
+- Email: [sniper45han@gmail.com](mailto:sniper45han@gmail.com)
+- Website: https://www.sungmin.me
+- Blog: https://blog.sungmin.me
+- GitHub: https://github.com/kennethanceyer
+- LinkedIn: https://www.linkedin.com/in/sungmin-han-768419133/
+- Location: Seoul, South Korea
 
-- The overall structure of the data pipeline and ML pipeline through Kubernetes, Kubeflow, MLflow, and Airflow can be designed and implemented at the production level.
-- Integrated collection and management of CDC(Change Data Capture) in data lake.
-- Data processing using Databricks Spark cluster and DW management through DeltaLake.
-- Organizing data security and policy manuals and reviewing governance issues for new systems.
-- Configuring the model to automate the testing and deployment process.
-- Ongoing collaboration and communication with engineers in California, US.
+## Career
 
-### Naver Clova (Worked for model deployment, Dialog engine, VoIP engineering)
+### IBM Korea (Confluent) | Customer Success Technical Architect
+_August 2026 - Present_
 
-- [Clova AI for Contact Center](https://clova.ai/aicontactcenter)
-- Develop and maintain a dialogue engine connecting TTS, STT, and NLU.
-- Developed using Python, Kotlin (SpringBoot2), Go.
-- Develop services for VoIP technologies including RTP and SIP/SDP in Go language, and implement encoding algorithms such as G.711.
-- Distributed configuration of containers for high availability configuration of components.
-- In the dialog design of the task-oriented dialog (TOD).
-- Participated in TensorRT and Pytorch serving optimization work.
-- An automated pipeline was built to detect the part of the user that could be perceived as a failure during the workflow.
-- The general CI/CD pipeline configuration and Kubernetes cluster management for serving.
-- Serves as an agile anchor representing the opinions of developers.
-- Leading Japanese engineers and collaborative projects with Japanese engineers.
+- Transitioned to IBM Korea following IBM's acquisition of Confluent, continuing the same Customer Success Technical Architect responsibilities for Confluent.
 
-### Campaign Intelligence (Team building, Leading, High-volume data processing)
+### Confluent Inc | Customer Success Technical Architect
+_January 2026 - August 2026 (8 months)_
 
-- [https://www.c-intelligence.com/main](https://www.c-intelligence.com/main)
-- Participated in major development from initial team building to launching.
-- A BI solution that requires pivoting, aggregation, and visualization of the required data in the format requested by the UI, with approximately 100 million data sets per customer.
-- Distributed processing for interactive queries and query builder development that changes depending on the database type are the main features.
-- Required a lot of review on the distributed query engine (Impala with Kudu, Presto, Hive on Tez, Tajo etc).
-- Implemented high-capacity data processing stream without occupying memory through reactive programming.
-- 2016, 2017 released to G-Star (Korea's largest game advertising partner B2B conference).
-- Served as Skilled Industry Personnel.
+### Riiid | MLOps Lead
+_January 2021 - April 2024 (3 years 3 months)_
 
-### Simsimi
+- Served **3M+** language learners by deploying **Knowledge Tracing, Score Prediction, and Recommender System** models.
+- Led the adoption of **Airflow 2.0** and built an **Airflow + Delta Lake + Kubernetes Pod Executor**–based architecture, automating **36** ML and data pipelines.
+- Introduced **Continuous Training (CT)**, automating **12** core ML pipelines → improved training productivity by **60%** and shortened model release cycles.
+- Accelerated AI learning workflows by building **Spark-based ELT pipelines**, establishing an **end-to-end MLOps framework** from data processing to production deployment.
+- **Impact:** Secured NM dollar contracts through strategic model implementation and product innovation, boosting company revenue and market position. (Financial figures confidential due to company policy)
 
-- About 200,000 DAU and over 1 million PV.
-- An intelligent chatbot that interacts with users.
-- Served 13 countries including Korea and major countries.
-- As a team leader, manage the overall schedule and airlift of development.
-- Participated in the development of the PoC for new contents and the overall development cycle required for the release cycle.
-- Served as Skilled Industry Personnel.
+### Naver Clova | Research Engineer
+_July 2018 - December 2020 (2 years 6 months)_
 
-### JisikLog
+- Developed an **AI dialogue system** with STT, TTS, and NLU, successfully commercialized with a major Japanese courier service.
+- Built a **VoIP platform in Go** (supporting RTP, SIP/SDP, G.711), ensuring stability and high-quality real-time communication at scale.
+- Contributed as a **core engineer** by executing end-to-end AI engineering from conception to launch, leading to commercialization.
+- **Presented at Line Engineering Day**, showcasing the system’s architecture and scalability to the developer community.
+- **Impact:** Developed product partnered with a large Japanese courier company, presented the technology at Line Engineering Day, and the stock price rose 7pp that day.
 
-- About 500,000 DAU and over 3 million PV.
-- It is a question-answer based business and it is servicing in Korea.
-- Service implementation work for Q/A knowledge service.
-- Responsible for the schema of the RDBMS, improving the slow query problem.
-- PoC and release by developing content-based Q/A as a chat interface.
-- Served as Skilled Industry Personnel.
+### IGAWorks | Software Engineer
+_November 2015 - May 2018 (2 years 7 months)_
 
-## EDUCATION
-- [Soongsil University / Media B.A. / Graphics Processing](http://eng.ssu.ac.kr/web/eng).
-   
-**Additional Education**
-   - Deep Learning course completion at KAIST AI graduate school (AI502).
+### JisikLog | Software Engineer
+_February 2015 - August 2015 (6 months)_
 
-## CERTIFICATION
+## Skills
 
-- **2015.7**  | CCNP Routing(CISCO)
-- **2012.10** | OCJP(Oracle)
-- **2012.7**  | CCNA(CISCO)
+- **Programming Language:** up, Python, Golang, Typescript, Kotlin, and C#
+- **ML Engineering:** Kubeflow, Triton, PyTorch, LLM (Prompt Engineering, SFT), LangChain
+- **Data Engineering:** Spark, Kafka, Databricks, BigQuery, Confluent, Airflow, and Fivetran
+- **Backend Engineering:** GitHub (w/ Actions), Docker, CI/CD, Clean code, and Testing
+- **Infrastructure:** Kubernetes, Helm chart, Terraform, Ansible, ArgoCD, APMs(Grafana, Prometheus), GPU on the multi-cluster environment (NCCL, Infini-band)
 
-## AWARDS
+## Education
 
-- **2020.1**  | Digital content award (Soongsil University)
-- **2014.11** | Visual Resume (Job Korea)
+- **Soongsil University** (Bachelor), Media (Graphics Programming)
 
-## TECHNICAL
+## Certifications
 
-- **DATA**: Databricks / GCP BigQuery / AWS Athena / AWS Redshift / Impala / Presto / Airflow
-- **CLOUD**: AWS(Most computing, messaging, and data stacks), GCP(BigQuery, GCS)
-- **BACKEND**: Strong at C# Golang, Python, Javascript, w/ Layered architecture
-- **FRONTEND**: Familiar w/ React + Typescript + Styled Component (Functional component style)
-- **HIGHLIGHT**: Strong against code that complies with Testing and Clean Code.
-
-## LANGUAGE
-
-- Korean: Native
-- English: Upper-intermediate
-- Japanese: Intermediate
-
-## SPEECH
-
-- [DEVIEW 2021](https://deview.kr/2021/sessions/493)
-- [Dataya Nolja 2021](https://event-us.kr/datayanolja2020/event/37854)
-- [Pycon 2021](https://2021.pycon.kr/session/33/)
-- [Pycon 2020](https://www.slideshare.net/KennethCeyer/in-python-open-source-pycon-korea-2020)
-- [GDG DevFest Seoul 2019](https://www.slideshare.net/KennethCeyer/ai-gdg-devfest-seoul-2019-187630418)
-- [DSTS 2019](https://www.slideshare.net/KennethCeyer/dsts-2019)
-- [GDG Extended Seoul 2019](https://www.slideshare.net/KennethCeyer/allreduce-for-distributed-learning-io-extended-seoul-152862108)
-- [GDG Golang Korea May](https://www.slideshare.net/KennethCeyer/grpc-goroutine-gdg-golang-korea-2019)
-- [HTML5 Forum 2018](https://www.slideshare.net/KennethCeyer/deep-dive-into-modern-frameworks-html5-forum-2018-124511710)
-- [GDG DevFest](https://www.slideshare.net/KennethCeyer/gdg-devfest-2017-seoul-82177288)
-- [Dataya Nolja 2017](https://www.slideshare.net/KennethCeyer/ss-80764533)
-- [Pycon 2018](https://www.slideshare.net/KennethCeyer/pycon-korea-2018-109833085)
-- [Pycon 2017](https://www.slideshare.net/KennethCeyer/dealing-with-python-reactively-pycon-korea-2017)
-- [XECon 2016](https://www.slideshare.net/KennethCeyer/angularjs-2-version-1-and-reactjs-69546904)
-- [HTML5 Forum](https://www.slideshare.net/KennethCeyer/deep-dive-into-modern-frameworks-html5-forum-2018-124511710)
-
-## ARTICLES
-
-- [D2 Naver - Go와 함께하는 전화망 서비스 구축 1편](https://d2.naver.com/helloworld/5827706)
-- [D2 Naver - Go와 함께하는 전화망 서비스 구축 2편](https://d2.naver.com/helloworld/0814313)
-- [챗봇을 위한 대화는 어떻게 디자인할까](https://d2.naver.com/helloworld/2110494)
-- [Test and Refactoring](https://www.slideshare.net/KennethCeyer/test-and-refactoring-139432204)
-- [다가오는 추상화의 위기 (The Looming Abstraction Crisis) 번역글](https://blog.pigno.se/post/183565621043/%EB%8B%A4%EA%B0%80%EC%98%A4%EB%8A%94-%EC%B6%94%EC%83%81%ED%99%94%EC%9D%98-%EC%9C%84%EA%B8%B0-the-looming-abstraction-crisis-%EB%B2%88%EC%97%AD%EA%B8%80)
-
-## ADDITIONAL
-
-- [GDG Golang Korea](https://www.facebook.com/gdggo/) Organizer (Google Developer Group)
-- [Data Korea](https://www.facebook.com/groups/datakr) Organizer
-- [PIGNOSE Writer](https://www.facebook.com/PIGNOSE-1735920843294891/)
-- Currently, Writing a book of Go language
-
-## REFERENCE
-
-- [Personal website](https://www.pigno.se)
-- [Blog](https://blog.pigno.se)
-- [Linkedin](https://www.linkedin.com/in/sungmin-han-768419133/)
-- [GitHub](https://www.github.com/KennethanCeyer)
-- [Philosophy](https://www.pigno.se/pignose-principle.html)
+- **CCNP Routing** (CISCO), 2015. 07
+- **OCJP** (Oracle), 2012. 10
+- **CCNA** (CISCO), 2012.07

@@ -1,0 +1,144 @@
+{
+  "name": "Sungmin Han",
+  "contact": {
+    "role1": "AI/ML & Cloud GDE (Google Developer Experts)",
+    "role2": "Google Cloud AI/ML and Modern Architecture Champion",
+    "role3": "Customer Success Technical Architect",
+    "role4": "AI Engineer",
+    "location": "Seoul, South Korea",
+    "email": "sniper45han@gmail.com",
+    "emailTitle": "Email",
+    "linkedinTitle": "LinkedIn",
+    "linkedin": "https://www.linkedin.com/in/sungmin-han-768419133/",
+    "githubTitle": "GitHub",
+    "github": "https://github.com/kennethanceyer",
+    "websiteTitle": "Website",
+    "website": "https://www.sungmin.me",
+    "blogTitle": "Blog",
+    "blog": "https://blog.sungmin.me",
+    "xTitle": "X",
+    "x": "https://x.com/smilehsm",
+    "youtubeTitle": "YouTube",
+    "youtube": "https://www.youtube.com/channel/UC2QzaBnGFKDTgFQn6qiqKuQ",
+    "facebookTitle": "Facebook",
+    "facebook": "https://www.facebook.com/han.sungmin/",
+    "instagramTitle": "Instagram",
+    "instagram": "https://www.instagram.com/pig.nose/"
+  },
+  "sections": {
+    "career": {
+      "title": "Career",
+      "history": [
+        {
+          "company": "IBM Korea (Confluent)",
+          "role": "Customer Success Technical Architect",
+          "period": "August 2026 - Present",
+          "tasks": [
+            "Transitioned to IBM Korea following IBM's acquisition of Confluent, continuing the same Customer Success Technical Architect responsibilities for Confluent."
+          ],
+          "impact": ""
+        },
+        {
+          "company": "Confluent Inc",
+          "role": "Customer Success Technical Architect",
+          "period": "January 2026 - August 2026 (8 months)",
+          "tasks": [],
+          "impact": ""
+        },
+        {
+          "company": "Riiid",
+          "role": "MLOps Lead",
+          "period": "January 2021 - April 2024 (3 years 3 months)",
+          "tasks": [
+            "Served [b]3M+[/b] language learners by deploying [b]Knowledge Tracing, Score Prediction, and Recommender System[/b] models.",
+            "Led the adoption of [b]Airflow 2.0[/b] and built an [b]Airflow + Delta Lake + Kubernetes Pod Executor[/b]–based architecture, automating [b]36[/b] ML and data pipelines.",
+            "Introduced [b]Continuous Training (CT)[/b], automating [b]12[/b] core ML pipelines → improved training productivity by [b]60%[/b] and shortened model release cycles.",
+            "Accelerated AI learning workflows by building [b]Spark-based ELT pipelines[/b], establishing an [b]end-to-end MLOps framework[/b] from data processing to production deployment."
+          ],
+          "impact": "Secured NM dollar contracts through strategic model implementation and product innovation, boosting company revenue and market position. (Financial figures confidential due to company policy)"
+        },
+        {
+          "company": "Naver Clova",
+          "role": "Research Engineer",
+          "period": "July 2018 - December 2020 (2 years 6 months)",
+          "tasks": [
+            "Developed an [b]AI dialogue system[/b] with STT, TTS, and NLU, successfully commercialized with a major Japanese courier service.",
+            "Built a [b]VoIP platform in Go[/b] (supporting RTP, SIP/SDP, G.711), ensuring stability and high-quality real-time communication at scale.",
+            "Contributed as a [b]core engineer[/b] by executing end-to-end AI engineering from conception to launch, leading to commercialization.",
+            "[b]Presented at Line Engineering Day[/b], showcasing the system’s architecture and scalability to the developer community."
+          ],
+          "impact": "Developed product partnered with a large Japanese courier company, presented the technology at Line Engineering Day, and the stock price rose 7pp that day."
+        },
+        {
+          "company": "IGAWorks",
+          "role": "Software Engineer",
+          "period": "November 2015 - May 2018 (2 years 7 months)",
+          "tasks": [],
+          "impact": ""
+        },
+        {
+          "company": "JisikLog",
+          "role": "Software Engineer",
+          "period": "February 2015 - August 2015 (6 months)",
+          "tasks": [],
+          "impact": ""
+        }
+      ]
+    },
+    "techStack": {
+      "title": "Skills",
+      "stacks": [
+        {
+          "category": "Programming Language",
+          "skills": "up, Python, Golang, Typescript, Kotlin, and C#"
+        },
+        {
+          "category": "ML Engineering",
+          "skills": "Kubeflow, Triton, PyTorch, LLM (Prompt Engineering, SFT), LangChain"
+        },
+        {
+          "category": "Data Engineering",
+          "skills": "Spark, Kafka, Databricks, BigQuery, Confluent, Airflow, and Fivetran"
+        },
+        {
+          "category": "Backend Engineering",
+          "skills": "GitHub (w/ Actions), Docker, CI/CD, Clean code, and Testing"
+        },
+        {
+          "category": "Infrastructure",
+          "skills": "Kubernetes, Helm chart, Terraform, Ansible, ArgoCD, APMs(Grafana, Prometheus), GPU on the multi-cluster environment (NCCL, Infini-band)"
+        }
+      ]
+    },
+    "education": {
+      "title": "Education",
+      "degrees": [
+        {
+          "level": "Bachelor",
+          "institution": "Soongsil University",
+          "major": "Media (Graphics Programming)"
+        }
+      ]
+    },
+    "certifications": {
+      "title": "Certifications",
+      "certs": [
+        {
+          "name": "CCNP Routing",
+          "issuer": "CISCO",
+          "date": "2015. 07"
+        },
+        {
+          "name": "OCJP",
+          "issuer": "Oracle",
+          "date": "2012. 10"
+        },
+        {
+          "name": "CCNA",
+          "issuer": "CISCO",
+          "date": "2012.07"
+        }
+      ]
+    }
+  }
+}

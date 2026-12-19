@@ -1,0 +1,144 @@
+{
+  "name": "한성민",
+  "contact": {
+    "role1": "AI/ML & Cloud GDE (Google Developer Experts)",
+    "role2": "Google Cloud AI/ML and Modern Architecture Champion",
+    "role3": "Customer Success Technical Architect",
+    "role4": "AI 엔지니어",
+    "location": "대한민국, 서울",
+    "email": "sniper45han@gmail.com",
+    "emailTitle": "이메일",
+    "linkedinTitle": "링크드인",
+    "linkedin": "https://www.linkedin.com/in/sungmin-han-768419133/",
+    "githubTitle": "깃허브",
+    "github": "https://github.com/kennethanceyer",
+    "websiteTitle": "웹사이트",
+    "website": "https://www.sungmin.me",
+    "blogTitle": "블로그",
+    "blog": "https://blog.sungmin.me",
+    "xTitle": "X",
+    "x": "https://x.com/smilehsm",
+    "youtubeTitle": "유튜브",
+    "youtube": "https://www.youtube.com/channel/UC2QzaBnGFKDTgFQn6qiqKuQ",
+    "facebookTitle": "페이스북",
+    "facebook": "https://www.facebook.com/han.sungmin/",
+    "instagramTitle": "인스타그램",
+    "instagram": "https://www.instagram.com/pig.nose/"
+  },
+  "sections": {
+    "career": {
+      "title": "경력",
+      "history": [
+        {
+          "company": "IBM Korea (Confluent)",
+          "role": "Customer Success Technical Architect",
+          "period": "2026년 8월 - 현재",
+          "tasks": [
+            "Confluent가 IBM에 인수되면서 IBM Korea 소속으로 전환되어 기존 Confluent Customer Success Technical Architect 역할을 이어서 수행."
+          ],
+          "impact": ""
+        },
+        {
+          "company": "Confluent Inc",
+          "role": "Customer Success Technical Architect",
+          "period": "2026년 1월 - 2026년 8월 (8개월)",
+          "tasks": [],
+          "impact": ""
+        },
+        {
+          "company": "뤼이드 (Riiid)",
+          "role": "MLOps Lead",
+          "period": "2021년 1월 - 2024년 4월 (3년 3개월)",
+          "tasks": [
+            "[b]300만 명 이상[/b]의 언어 학습자에게 [b]지식 추적, 점수 예측, 추천 시스템[/b] 모델을 배포하여 서비스 제공.",
+            "[b]Airflow 2.0 도입[/b]을 주도하고 [b]Airflow, Delta Lake, Kubernetes Pod Executor 기반 아키텍처[/b]를 구축하여 [b]36개[/b]의 ML 및 데이터 파이프라인 자동화.",
+            "[b]지속적 학습(CT)을 도입[/b]하여 [b]12개[/b]의 핵심 ML 파이프라인을 자동화 → [b]학습 생산성 60% 향상[/b] 및 모델 출시 주기 단축.",
+            "[b]Spark 기반 ELT 파이프라인[/b] 구축으로 AI 학습 워크플로우를 가속화하고, 데이터 처리부터 배포까지 [b]End-to-End MLOps 프레임워크[/b] 구축."
+          ],
+          "impact": "전략적 모델 구현 및 제품 혁신으로 수백만 달러 규모 계약 확보, 회사 매출 및 시장 지위 향상에 기여. (회사 정책에 따라 재무 수치는 대외비)"
+        },
+        {
+          "company": "네이버 클로바 (Naver Clova)",
+          "role": "리서치 엔지니어",
+          "period": "2018년 7월 - 2020년 12월 (2년 6개월)",
+          "tasks": [
+            "STT, TTS, NLU를 포함한 [b]AI 대화 시스템[/b] 개발, 일본 주요 택배사와 성공적으로 상용화.",
+            "Go 언어 기반 [b]VoIP 플랫폼[/b](RTP, SIP/SDP, G.711 지원) 구축, 대규모 실시간 통신의 안정성 및 고품질 보장.",
+            "프로젝트 기획부터 출시까지 [b]코어 엔지니어[/b]로 참여, End-to-End AI 엔지니어링을 수행하여 상용화에 기여.",
+            "[b]Line Engineering Day[/b]에서 시스템 아키텍처 및 확장성 발표."
+          ],
+          "impact": "일본 대형 택배사와 제휴 제품 개발. Line Engineering Day에서 기술 발표 후 당일 주가 7%p 상승."
+        },
+        {
+          "company": "아이지에이웍스 (IGAWorks)",
+          "role": "소프트웨어 엔지니어",
+          "period": "2015년 11월 - 2018년 5월 (2년 7개월)",
+          "tasks": [],
+          "impact": ""
+        },
+        {
+          "company": "지식로그 (JisikLog)",
+          "role": "소프트웨어 엔지니어",
+          "period": "2015년 2월 - 2015년 8월 (6개월)",
+          "tasks": [],
+          "impact": ""
+        }
+      ]
+    },
+    "techStack": {
+      "title": "보유 기술",
+      "stacks": [
+        {
+          "category": "프로그래밍 언어",
+          "skills": "up, Python, Golang, Typescript, Kotlin, C#"
+        },
+        {
+          "category": "ML 엔지니어링",
+          "skills": "Kubeflow, Triton, PyTorch, LLM (Prompt Engineering, SFT), LangChain"
+        },
+        {
+          "category": "데이터 엔지니어링",
+          "skills": "Spark, Kafka, Databricks, BigQuery, Confluent, Airflow, Fivetran"
+        },
+        {
+          "category": "백엔드 엔지니어링",
+          "skills": "GitHub (w/ Actions), Docker, CI/CD, Clean code, Testing"
+        },
+        {
+          "category": "인프라",
+          "skills": "Kubernetes, Helm chart, Terraform, Ansible, ArgoCD, APMs(Grafana, Prometheus), GPU on the multi-cluster environment (NCCL, Infini-band)"
+        }
+      ]
+    },
+    "education": {
+      "title": "학력",
+      "degrees": [
+        {
+          "level": "학사",
+          "institution": "숭실대학교",
+          "major": "미디어 (그래픽스 프로그래밍)"
+        }
+      ]
+    },
+    "certifications": {
+      "title": "자격증",
+      "certs": [
+        {
+          "name": "CCNP Routing",
+          "issuer": "CISCO",
+          "date": "2015년 7월"
+        },
+        {
+          "name": "OCJP",
+          "issuer": "Oracle",
+          "date": "2012년 10월"
+        },
+        {
+          "name": "CCNA",
+          "issuer": "CISCO",
+          "date": "2012년 7월"
+        }
+      ]
+    }
+  }
+}
